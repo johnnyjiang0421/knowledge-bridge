@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+ovcli.conf
+**/vault-sync-state.json*
+**/.obsidian/
+example-vault/inbox/drafts/*.md
